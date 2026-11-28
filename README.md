@@ -1,5 +1,9 @@
 # wearos-expandnotif
 
+<p align="center">
+  <img src="docs/social-preview.png" alt="wearos-expandnotif: notifications open full screen in any app, just like on the watch face">
+</p>
+
 A small Wear OS app that opens new notifications full screen wherever you are, the way they open on the watch face.
 
 On the watch face, Wear OS shows an incoming notification full screen. Inside an app it only shows a small icon at the bottom of the screen, and you have to tap it to read the notification. This app is an accessibility service that taps that icon for you as soon as it appears.
