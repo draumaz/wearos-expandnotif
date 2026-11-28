@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Auto Expand</string>
-    <string name="service_label">Auto Expand</string>
+    <string name="app_name">wearos-expandnotif</string>
+    <string name="service_label">wearos-expandnotif</string>
     <string name="service_description">Opens new notifications full screen while you are in an app, the same way they open on the watch face. It does this by tapping the small notification icon at the bottom of the screen for you. Nothing on screen is read or stored.</string>
 </resources>

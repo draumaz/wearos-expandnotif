@@ -95,7 +95,7 @@ private fun SettingsScreen(prefs: Prefs) {
     val listState = rememberScalingLazyListState()
     ScreenScaffold(scrollState = listState) { padding ->
         ScalingLazyColumn(state = listState, contentPadding = padding) {
-            item { ListHeader { Text("Auto Expand") } }
+            item { ListHeader { Text("wearos-expandnotif") } }
 
             item {
                 if (serviceOn) {

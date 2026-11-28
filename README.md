@@ -9,7 +9,7 @@ Tested on a Pixel Watch 2 (Wear OS 6, API 37).
 ## Setup
 
 1. Build and install: `./gradlew installDebug`
-2. Open **Auto Expand** on the watch and tap **Turn on**, then enable the service in Accessibility settings.
+2. Open **wearos-expandnotif** on the watch and tap **Turn on**, then enable the service in Accessibility settings.
 
    Or over adb:
 
