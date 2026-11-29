@@ -12,14 +12,14 @@ Tested on a Pixel Watch 2 (Wear OS 6, API 37).
 
 ## Setup
 
-1. Build and install: `./gradlew installDebug`
+1. Install. Either download `wearos-expandnotif-<version>.apk` from [Releases](https://github.com/draumaz/wearos-expandnotif/releases) and run `adb install wearos-expandnotif-<version>.apk`, or build from source with `./gradlew installDebug`.
 2. Open **wearos-expandnotif** on the watch and tap **Turn on**, then enable the service in Accessibility settings.
 
-   Or over adb:
+   Or over adb (for a debug build, the package is `xyz.draumaz.wearosexpandnotif.debug`):
 
    ```
    adb shell settings put secure enabled_accessibility_services \
-     xyz.draumaz.wearosexpandnotif.debug/xyz.draumaz.wearosexpandnotif.AutoExpandService
+     xyz.draumaz.wearosexpandnotif/xyz.draumaz.wearosexpandnotif.AutoExpandService
    ```
 
    This replaces any other enabled accessibility services; to keep them, add this one to the existing list, separated by `:`.

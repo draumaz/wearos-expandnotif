@@ -7,6 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -61,7 +62,9 @@ private var nextId = 1
 
 /** Posts a notification after a short delay, so it arrives while this app is open. */
 private fun sendTestNotification(activity: ComponentActivity) {
-    if (activity.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) !=
+    // POST_NOTIFICATIONS is only a runtime permission from API 33; below that it is granted.
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+        activity.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) !=
         PackageManager.PERMISSION_GRANTED
     ) {
         activity.requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
@@ -109,10 +112,7 @@ private fun SettingsScreen(prefs: Prefs) {
                     Button(
                         onClick = {
                             runCatching {
-                                ctx.startActivity(
-                                    Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
-                                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-                                )
+                                ctx.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
                             }
                         },
                         modifier = Modifier.fillMaxWidth(),
